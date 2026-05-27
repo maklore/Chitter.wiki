@@ -110,6 +110,12 @@ Clears the queue, removes all particles, and removes font sprites added at runti
 
 **Particles and SDF Font effects are also integrated into the modifier tag system.**
 
+> Particles are prioritised when drawing. 
+>
+> That means you can for example fade out particle modifiers
+>
+> and let normal modifiers take over when after fading out.
+
 Particles example: 
 
 ```gml
