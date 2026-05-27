@@ -1,4 +1,7 @@
 <sub>(  WORK IN PROGRESS  )</sub>
+
+> Works only with monospace font for now.
+
 ## .initialise(fontASSET, [soundASSET], [breakWidth])
 
 ```gml
