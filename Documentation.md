@@ -291,6 +291,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 | TAG | TYPE |
 |-|-|
 | rainbow | BOOL |
+| rainbow_backward | BOOL |
 | rainbow_speed | REAL |
 | rainbow_fade_in | BOOL |
 | rainbow_fade_out | BOOL |
