@@ -174,6 +174,17 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 **Comprehensive list of currently available modifier tags and value types:**
 
+
+<details>
+<summary>FONT</summary>
+	
+| TAG | TYPE |
+|-|-|
+| font | Asset.GMFont |
+	
+</details>
+
+
 <details>
 <summary>LINE BREAK - Not needed when using multi-line string literals.</summary>
 	
