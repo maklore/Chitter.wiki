@@ -176,7 +176,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 
 <details>
-<summary>FONT</summary>
+<summary>FONT - _fontDrawEach must be enabled to have spacing work properly.</summary>
 	
 | TAG | TYPE |
 |-|-|
