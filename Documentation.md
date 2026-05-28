@@ -1,7 +1,5 @@
 <sub>(  WORK IN PROGRESS  )</sub>
 
-> Works only with monospace font for now.
-
 ## .initialise(_fontASSET, _fontColour, [_soundASSET])
 
 ```gml
@@ -17,6 +15,13 @@ Initialises Chitter.
 | `_fontASSET` | Asset.GMFont | Base font to be drawn |
 | `_fontColour` | Constant.colour or Real | Base colour to be drawn |
 | `[_soundASSET]` | Asset.GMSound | Plays set sound per drawn character |
+| `[_fontDrawEach]` | Bool | Set true if using a non monospace font |
+
+> Using a non monospace font draws each letter 
+>
+> at a time compared to the the alternative.
+>
+> As such it uses more resources.
 
 ## .add(_string, [_talkerName], [_talkerSprite])
 
