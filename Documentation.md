@@ -2,10 +2,10 @@
 
 > Works only with monospace font for now.
 
-## .initialise(fontASSET, [soundASSET], [breakWidth])
+## .initialise(_fontASSET, _fontColour, [_soundASSET])
 
 ```gml
-Chitter().initialise(fontASSET);
+Chitter().initialise(fontASSET, fontColour);
 ```
 
 Initialises Chitter.
@@ -14,21 +14,19 @@ Initialises Chitter.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
-| `fontASSET` | Asset.GMFont | Base font to be drawn |
-| `[soundASSET]` | Asset.GMSound | Plays set sound per drawn character |
-| `[breakWidth]` | REAL | Adds new line on the first space character it finds after reaching break width. |
+| `_fontASSET` | Asset.GMFont | Base font to be drawn |
+| `_fontColour` | Id.colour | Base colour to be drawn |
+| `[_soundASSET]` | Asset.GMSound | Plays set sound per drawn character |
 
-> Recommend not using `breakWidth` with multi-line string literals. (Unpredictable outcomes)
-
-## .add(string, [talkerName], [talkerSprite])
+## .add(_string, [_talkerName], [_talkerSprite])
 
 Adds modified strings to the queue.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
-| `string`| String | Modified string |
-| `[talkerName]` | String | String name of talker |
-| `[talkerSprite]` | Asset.GMSprite | Sprite asset of talker |
+| `_string`| String | Modified string |
+| `[_talkerName]` | String | String name of talker |
+| `[_talkerSprite]` | Asset.GMSprite | Sprite asset of talker |
 
 
 **Examples:**
@@ -46,6 +44,10 @@ Chitter().add(@"Here is a [colour : #0000ff]blue[] colour.
 Here is a new line with a [colour : #00ff00]green[] colour.");
 ```
 > Modifiers can not span over multiple lines. Must be per line.
+
+> There is no automatic line break for normal strings.
+>
+> Please use multi-line string literals if you want line breaks.
 
 ## .talker()
 
@@ -83,18 +85,18 @@ if keyboard_check_pressed(vk_space) {
 ```
 > Recommend adding it to a triggered event of an object.
 
-## .draw(x, y)
+## .draw(_x, _y)
 
 ```gml
-Chitter().draw();
+Chitter().draw(_x, _y);
 ```
 
 Draw the modified string.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
-| `x`| REAL | X position of modified string to be drawn |
-| `y` | REAL | Y position of modified string to be drawn |
+| `_x`| REAL | X position of modified string to be drawn |
+| `_y` | REAL | Y position of modified string to be drawn |
 
 > Recommend adding it to the draw GUI event of an object.
 
