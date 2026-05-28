@@ -2,7 +2,7 @@
 
 > Works only with monospace font for now.
 
-## .initialise(_fontASSET, _fontColour, [_fontDrawEach], [_soundASSET])
+## .initialise(_fontASSET, _fontColour, [_soundASSET])
 
 ```gml
 Chitter().initialise(fontASSET, fontColour);
@@ -16,7 +16,6 @@ Initialises Chitter.
 |-|-|-|
 | `_fontASSET` | Asset.GMFont | Base font to be drawn |
 | `_fontColour` | Constant.colour or Real | Base colour to be drawn |
-| `[_fontDrawEach]` | Bool | Set if each letter is to be drawn individually !WIP! |
 | `[_soundASSET]` | Asset.GMSound | Plays set sound per drawn character |
 
 ## .add(_string, [_talkerName], [_talkerSprite])
