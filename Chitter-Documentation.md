@@ -176,7 +176,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 
 <details>
-<summary>FONT - _fontDrawEach must be enabled to have spacing work properly.</summary>
+<summary>FONT (_fontDrawEach must be enabled to have spacing work properly.)</summary>
 	
 | TAG | TYPE |
 |-|-|
@@ -186,7 +186,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 
 <details>
-<summary>LINE BREAK - Not needed when using multi-line string literals.</summary>
+<summary>LINE BREAK (Not needed when using multi-line string literals.)</summary>
 	
 | TAG | TYPE |
 |-|-|
@@ -238,7 +238,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 </details>
 
 <details>
-<summary>COLOUR RANDOM</summary>
+<summary>COLOUR - RANDOM</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
@@ -385,7 +385,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 </details>
 <details>
-<summary>SDF CORE</summary>
+<summary>SDF - CORE</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
@@ -401,7 +401,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 </details>
 <details>
-<summary>SDF OUTLINE</summary>
+<summary>SDF - OUTLINE</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
@@ -420,7 +420,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 </details>
 <details>
-<summary>SDF GLOW</summary>
+<summary>SDF - GLOW</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
@@ -440,7 +440,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 
 </details>
 <details>
-<summary>SDF SHADOW</summary>
+<summary>SDF - SHADOW</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
@@ -507,7 +507,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 </details>
 
 <details>
-<summary>PARTICLES - ID - New ID required per unique collection of particle effects in an ascending order.</summary>
+<summary>PARTICLES - ID (New ID required per unique collection of particle effects in an ascending order.)</summary>
   
 | TAG | TYPE |
 |-|-|
@@ -770,5 +770,36 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 | part_life | BOOL |
 | part_life_min | REAL |
 | part_life_max | REAL |
+
+</details>
+<details>
+<summary> PARTICLES - WAVE</summary>
+  
+| TAG | TYPE |
+|-|-|
+| part_wave_x | BOOL |
+| part_wave_y | BOOL |
+| part_wave_frq | REAL |
+| part_wave_amp | REAL |
+| part_wave_sep | REAL |
+| part_wave_fade_in  | BOOL |
+| part_wave_fade_out | BOOL |
+| part_wave_fade_frames | REAL |
+
+</details>
+
+<details>
+<summary>PARTICLES - PULSATE</summary>
+  
+| TAG | TYPE |
+|-|-|
+| part_pulsate_x | BOOL |
+| part_pulsate_y | BOOL |
+| part_pulsate_frq | REAL |
+| part_pulsate_amp | REAL |
+| part_pulsate_sep | REAL |
+| part_pulsate_fade_in  | BOOL |
+| part_pulsate_fade_out | BOOL |
+| part_pulsate_fade_frames | REAL |
 
 </details>
