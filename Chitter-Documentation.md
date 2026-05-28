@@ -376,13 +376,19 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 </details>
 
 <details>
-<summary>SDF EFFECTS</summary>
+<summary>SDF</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
 | sdf | BOOL |
 | sdf_thickness | REAL |
-| |
+
+</details>
+<details>
+<summary>SDF CORE</summary>
+  
+| TAG | TYPE | RANGE |
+|-|-|-|
 | sdf_core_colour | HEX OR REAL |
 | sdf_core_colour_random | BOOL |
 | sdf_core_colour_random_red | REAL | (0 - 255) |
@@ -392,7 +398,13 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 | sdf_core_alpha | REAL |
 | sdf_core_rainbow | BOOL |
 | sdf_core_rainbow_speed | REAL |
-| |
+
+</details>
+<details>
+<summary>SDF OUTLINE</summary>
+  
+| TAG | TYPE | RANGE |
+|-|-|-|
 | sdf_outline | BOOL |
 | sdf_outline_distance | REAL |
 | |
@@ -405,7 +417,13 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 | sdf_outline_alpha | REAL |
 | sdf_outline_rainbow | BOOL |
 | sdf_outline_rainbow_speed | REAL |
-| |
+
+</details>
+<details>
+<summary>SDF GLOW</summary>
+  
+| TAG | TYPE | RANGE |
+|-|-|-|
 | sdf_glow | BOOL |
 | sdf_glow_start | REAL |
 | sdf_glow_end | REAL |
@@ -419,7 +437,13 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 | sdf_glow_alpha | REAL |
 | sdf_glow_rainbow | BOOL |
 | sdf_glow_rainbow_speed | REAL |
-| |
+
+</details>
+<details>
+<summary>SDF SHADOW</summary>
+  
+| TAG | TYPE | RANGE |
+|-|-|-|
 | sdf_shadow | BOOL |
 | sdf_shadow_softness | REAL |
 | sdf_shadow_offset_x | REAL |
