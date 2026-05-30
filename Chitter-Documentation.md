@@ -240,6 +240,18 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 </details>
 
 <details>
+<summary>COLOUR - MERGE</summary>
+	
+| TAG | TYPE | RANGE |
+|-|-|-|
+| colour_merge  | BOOL | 
+| colour_merge_1 | HEX OR REAL |
+| colour_merge_2 | HEX OR REAL |
+| colour_merge_amount | REAL | (0-1)|
+
+</details>
+
+<details>
 <summary>COLOUR - RANDOM</summary>
   
 | TAG | TYPE | RANGE |
