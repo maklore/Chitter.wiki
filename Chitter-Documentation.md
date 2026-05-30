@@ -141,11 +141,13 @@ SDF Font effects example:
 Chitter().add("[colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff]Hello World![]");
 ```
 
-> If you want to change the colour of effects outside the main body when using SDF,
+> If you want to change the colour of effects outside the core body when using SDF
+>
+> and have the colour of the core body be other than white,
 >
 > include the tag `colour : #ffffff`, and then use the tag `sdf_core_colour` to set
 >
-> the colour of the main body if needed.
+> the colour of the core body to the desired colour.
 >
 > Since SDF colours multiplies with the existing colour,
 >
