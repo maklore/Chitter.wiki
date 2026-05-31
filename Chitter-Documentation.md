@@ -395,7 +395,7 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
 </details>
 
 <details>
-<summary>SDF</summary>
+<summary>SDF (SDF must be enabled in font asset, recommend spread of 32.)</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
