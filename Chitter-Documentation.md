@@ -75,7 +75,7 @@ Returns current active talker sprite set in `.add()` or added through modifier t
 Chitter().next("0_0");
 ```
 
-Sends the modified string from the queue to be drawn.
+Sends the modified string from the queue to be drawn, and removes it from the queue.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
