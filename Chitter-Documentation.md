@@ -183,7 +183,7 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
 
 
 <details>
-<summary>FONT (_fontDrawEach must be enabled to have spacing work properly.)</summary>
+<summary>FONT (_fontDrawEach must be enabled in .initialise() to have spacing work properly.)</summary>
 	
 | TAG | TYPE |
 |-|-|
