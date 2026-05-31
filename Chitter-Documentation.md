@@ -23,15 +23,16 @@ Initialises Chitter.
 >
 > As such it uses more resources.
 
-## .add(_string, [_talkerName], [_talkerSprite])
+## .add(_id, _name, _string, [_sprite])
 
-Adds modified strings to the queue.
+Add name, modified string, and sprite of the talker to a queue system.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
+| `_id` | string | Unique ID for the queue |
+| `_name` | String | String name of talker |
 | `_string`| String | Modified string |
-| `[_talkerName]` | String | String name of talker |
-| `[_talkerSprite]` | Asset.GMSprite | Sprite asset of talker |
+| `[_sprite]` | Asset.GMSprite | Sprite asset of talker |
 
 
 **Examples:**
@@ -39,13 +40,13 @@ Adds modified strings to the queue.
 The substring "blue" will draw in a blue colour.
 
 ```gml
-Chitter().add("Here is a [colour : #0000ff]blue[] colour.");
+Chitter().add("0_0", "Maklore", "Here is a [colour : #0000ff]blue[] colour.");
 ```
 
 You can also use multi-line string literals.
 
 ```gml
-Chitter().add(@"Here is a [colour : #0000ff]blue[] colour.
+Chitter().add("0_0", "Maklore",@"Here is a [colour : #0000ff]blue[] colour.
 Here is a new line with a [colour : #00ff00]green[] colour.");
 ```
 > Modifiers can not span over multiple lines. Must be per line.
@@ -68,13 +69,17 @@ Chitter().sprite();
 ``` 
 Returns current active talker sprite set in `.add()` or added through modifier tags.
 
-## .next()
+## .next(_id)
 
 ```gml
-Chitter().next();
+Chitter().next("0_0");
 ```
 
-Sends the modified string from the queue to be drawn while clearing all previous set modifiers.
+Sends the modified string from the queue to be drawn.
+
+| ARGUMENT | TYPE | DESCRIPTION |
+|-|-|-|
+| `_id` | string | Unique ID to fetch from the queue |
 
 >While the modified string is being drawn, calling this again will auto skip the drawing and display the whole string modified.
 >
@@ -85,7 +90,7 @@ Example to call function:
 
 ```gml
 if keyboard_check_pressed(vk_space) {
-	Chitter().next();
+	Chitter().next("0_0");
 }
 ```
 > Recommend adding it to a triggered event of an object.
@@ -126,19 +131,19 @@ Clears the queue, removes all particles, and removes font sprites added at runti
 Particles example: 
 
 ```gml
-Chitter().add("Hello [particles : true, part_id : 0, part_colour1 : #ff0000]world![]");
+Chitter().add("0_0", "Maklore", "Hello [particles : true, part_id : 0, part_colour1 : #ff0000]world![]");
 ```
 
 For each ***unique*** particle group effects you must increase the part_id ***index*** in an ***ascending*** order.
 
 ```gml
-Chitter().add("[particles : true, part_id : 0, part_colour1 : #ff0000]Hello[] [particles : true, part_id : 1, part_colour1 : #00ff00]world![]");
+Chitter().add("0_0", "Maklore", "[particles : true, part_id : 0, part_colour1 : #ff0000]Hello[] [particles : true, part_id : 1, part_colour1 : #00ff00]world![]");
 ```
 
 SDF Font effects example:
 
 ```gml
-Chitter().add("[colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff]Hello World![]");
+Chitter().add("0_0", "Maklore", "[colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff]Hello World![]");
 ```
 
 > If you want to change the colour of effects outside the core body when using SDF
@@ -167,7 +172,7 @@ sdf_white_outline = "colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sd
 ```
 > Example 2:
 ```gml
-Chitter().add("[sdf_white_outline]Hello World![]");
+Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
 ```
 
 
