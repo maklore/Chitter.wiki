@@ -610,7 +610,7 @@ Chitter().add("[sdf_white_outline]Hello World![]");
 | part_direction | BOOL |
 | part_direction_min    | REAL |
 | part_direction_max    | REAL |
-| part_direction_incr   | REAL |
+| part_direction_increase   | REAL |
 | part_direction_wiggle | BOOL |
 
 </details>
