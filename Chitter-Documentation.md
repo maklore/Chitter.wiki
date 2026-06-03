@@ -72,14 +72,14 @@ Returns true if queue is empty.
 ```gml
 Chitter().talker();
 ```
-Returns current active talker name set in `.add()` or added through modifier tags.
+Returns current active talker name set in `.add()` or added through modifier tags, else returns 0.
 
 ## .sprite()
 
 ```gml
 Chitter().sprite();
 ``` 
-Returns current active talker sprite set in `.add()` or added through modifier tags.
+Returns current active talker sprite set in `.add()` or added through modifier tags, else returns 0.
 
 ## .next(_id)
 
