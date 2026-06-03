@@ -29,7 +29,7 @@ Add name, modified string, and sprite of the talker to a queue system.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
-| `_id` | string | Unique ID for the queue |
+| `_id` | string | Queue ID|
 | `_name` | String | String name of talker |
 | `_string`| String | Modified string |
 | `[_sprite]` | Asset.GMSprite | Sprite asset of talker |
@@ -55,6 +55,18 @@ Here is a new line with a [colour : #00ff00]green[] colour.");
 >
 > Please use multi-line string literals if you want line breaks.
 
+## .queue_empty(_id)
+
+```gml
+Chitter().queue_empty();
+```
+
+| ARGUMENT | TYPE | DESCRIPTION |
+|-|-|-|
+| `_id` | string | Queue ID |
+
+Returns true if queue is empty.
+
 ## .talker()
 
 ```gml
@@ -79,7 +91,7 @@ Sends the modified string from the queue to be drawn, and removes it from the qu
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
-| `_id` | string | Unique ID to fetch from the queue |
+| `_id` | string | Queue ID |
 
 >While the modified string is being drawn, calling this again will auto skip the drawing and display the whole string modified.
 >
