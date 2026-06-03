@@ -171,7 +171,7 @@ Chitter().add("0_0", "Maklore", "[colour : #ffffff, sdf : true, sdf_core_colour 
 > it can behave in unintended ways if the base colour is not set to white.
 
 <br></br>
-You can also predefine modification tags in **Chitter_predefined_mods** script file.
+You can also predefine modification tags in **Chitter_premods** script file.
 
 Adding the string variable in the `Example 1` below to the constructor function, makes it so you
 
