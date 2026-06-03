@@ -1,6 +1,6 @@
 <sub>(  WORK IN PROGRESS  )</sub>
 
-## .initialise(_fontASSET, _fontColour, [_soundASSET])
+## .initialise(_fontASSET, _fontColour, [_soundASSET], [_fontDrawEach])
 
 ```gml
 Chitter().initialise(fontASSET, fontColour);
