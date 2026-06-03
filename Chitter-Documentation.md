@@ -58,7 +58,7 @@ Here is a new line with a [colour : #00ff00]green[] colour.");
 ## .queue_empty(_id)
 
 ```gml
-Chitter().queue_empty();
+Chitter().queue_empty("0_0");
 ```
 
 | ARGUMENT | TYPE | DESCRIPTION |
