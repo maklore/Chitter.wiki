@@ -12,9 +12,9 @@ Initialises Chitter.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
-| `_fontASSET` | Asset.GMFont | Base font to be drawn |
-| `_fontColour` | Constant.colour or Real | Base colour to be drawn |
-| `[_soundASSET]` | Asset.GMSound | Plays set sound per drawn character |
+| `_fontASSET` | Asset.GMFont | Base font |
+| `_fontColour` | Constant.colour or Real | Base font colour |
+| `[_soundASSET]` | Asset.GMSound | Base sound |
 | `[_fontDrawEach]` | Bool | Set true if using a non monospace font |
 
 > Using a non monospace font draws each letter 
