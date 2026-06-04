@@ -127,7 +127,7 @@ Draw the modified string.
 ```gml
 Chitter().cleanup();
 ```
-Clears the queue, removes all particles, and removes font sprites added at runtime from memory.
+Removes all font sprites created at `.initialise()` from memory.
 
 <br> </br>
 ## USEFUL INFORMATION
