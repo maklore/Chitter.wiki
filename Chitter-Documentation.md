@@ -533,7 +533,7 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
   
 | TAG | TYPE |
 |-|-|
-| particles | BOOL |
+| part | BOOL |
 
 </details>
 
@@ -554,6 +554,15 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
 | part_fade_in | NOT YET IMPLEMENTED |
 | part_fade_out | BOOL |
 | part_fade_frames | REAL |
+
+</details>
+
+<details>
+<summary>PARTICLES - DRAW TEXT (Enables drawing text in front of particles when changing sprite image)</summary>
+  
+| TAG | TYPE |
+|-|-|
+| part_draw_text | BOOL |
 
 </details>
 
