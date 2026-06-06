@@ -382,7 +382,7 @@
 </details>
 
 <details>
-<summary>PART - OFFSET X</summary>
+<summary>PARTICLES - OFFSET X</summary>
 	
 | TAG | TYPE |
 |-|-|
@@ -392,7 +392,7 @@
 </details>
 
 <details>
-<summary>PART - OFFSET Y</summary>
+<summary>PARTICLES - OFFSET Y</summary>
 	
 | TAG | TYPE |
 |-|-|
