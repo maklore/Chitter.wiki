@@ -312,6 +312,7 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
 | wave_frq | REAL |
 | wave_amp | REAL |
 | wave_sep | REAL |
+| wave_angle | REAL |
 | wave_fade_in  | BOOL |
 | wave_fade_out | BOOL |
 | wave_fade_frames | REAL |
