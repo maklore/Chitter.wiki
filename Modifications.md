@@ -406,7 +406,7 @@
   
 | TAG | TYPE |
 |-|-|
-| part_fade_in | NOT YET IMPLEMENTED |
+| part_fade_in | BOOL |
 | part_fade_out | BOOL |
 | part_fade_frames | REAL |
 
