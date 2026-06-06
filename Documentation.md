@@ -1,5 +1,3 @@
-<sub>(  WORK IN PROGRESS  )</sub>
-
 ## .initialise(_fontASSET, _fontColour, [_soundASSET], [_fontDrawEach])
 
 ```gml
