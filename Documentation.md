@@ -51,7 +51,7 @@ Here is a new line with a [colour : #00ff00]green[] colour.");
 
 > There is no automatic line break for normal strings.
 >
-> Please use multi-line string literals if you want line breaks.
+> Please use multi-line string literals or `\n` if you want line breaks.
 
 ## .queue_empty(_id)
 
