@@ -223,7 +223,7 @@
 </details>
 
 <details>
-<summary>SDF (SDF must be enabled in font asset, recommend spread of 32.)</summary>
+<summary>SDF (SDF must be enabled in font asset, recommend max spread for best effect)</summary>
   
 | TAG | TYPE | RANGE |
 |-|-|-|
