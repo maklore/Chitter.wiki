@@ -10,16 +10,6 @@
 	
 </details>
 
-
-<details>
-<summary>LINE BREAK (Not needed when using multi-line string literals)</summary>
-	
-| TAG | TYPE |
-|-|-|
-| line_break | BOOL |
-	
-</details>
-
 <details>
 <summary>ALPHA</summary>
 
