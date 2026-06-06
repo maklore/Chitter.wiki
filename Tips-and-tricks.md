@@ -46,9 +46,9 @@ seen in `Example 2`.
 
 > Example 1:
 ```gml
-sdf_white_outline = "colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff"
+SDF_white_outline = "colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff"
 ```
 > Example 2:
 ```gml
-Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
+Chitter().add("0_0", "Maklore", "[SDF_white_outline]Hello World![]");
 ```
