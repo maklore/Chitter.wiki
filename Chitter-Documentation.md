@@ -307,8 +307,7 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
   
 | TAG | TYPE |
 |-|-|
-| wave_x | BOOL |
-| wave_y | BOOL |
+| wave | BOOL |
 | wave_frq | REAL |
 | wave_amp | REAL |
 | wave_sep | REAL |
