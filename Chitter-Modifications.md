@@ -2,7 +2,7 @@
 
 
 <details>
-<summary>FONT (_fontDrawEach must be enabled in .initialise() to have spacing work properly.)</summary>
+<summary>FONT (_fontDrawEach must be enabled in .initialise() to have spacing work properly)</summary>
 	
 | TAG | TYPE |
 |-|-|
@@ -12,7 +12,7 @@
 
 
 <details>
-<summary>LINE BREAK (Not needed when using multi-line string literals.)</summary>
+<summary>LINE BREAK (Not needed when using multi-line string literals)</summary>
 	
 | TAG | TYPE |
 |-|-|
@@ -354,7 +354,7 @@
 </details>
 
 <details>
-<summary>PARTICLES - ID (New ID required per unique collection of particle effects in an ascending order.)</summary>
+<summary>PARTICLES - ID (New ID required per unique collection of particle effects in an ascending order)</summary>
   
 | TAG | TYPE |
 |-|-|
