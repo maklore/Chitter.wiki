@@ -185,7 +185,7 @@
 | TAG | TYPE | DESC |
 |-|-|-|
 | wait | REAL | FRAME COUNT |
-
+| wait_seconds | REAL | SECONDS |
 </details>
 
 <details>
