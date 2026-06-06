@@ -374,9 +374,18 @@ Chitter().add("0_0", "Maklore", "[sdf_white_outline]Hello World![]");
 <details>
 <summary>WRITE SPEED</summary>
   
-| TAG | TYPE |
-|-|-|
-| write_speed | REAL |
+| TAG | TYPE | DESC |
+|-|-|-|
+| write_speed | REAL | FRAMES PER GAME SPEED |
+
+</details>
+
+<details>
+<summary>WAIT</summary>
+  
+| TAG | TYPE | DESC |
+|-|-|-|
+| wait | REAL | FRAME COUNT |
 
 </details>
 
