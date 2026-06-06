@@ -2,6 +2,26 @@
 
 
 <details>
+<summary>OFFSET X</summary>
+	
+| TAG | TYPE |
+|-|-|
+| offset_x | REAL |
+| offset_x_return_speed | REAL |
+	
+</details>
+
+<details>
+<summary>OFFSET Y</summary>
+	
+| TAG | TYPE |
+|-|-|
+| offset_y | REAL |
+| offset_y_return_speed | REAL |
+	
+</details>
+
+<details>
 <summary>FONT (_fontDrawEach must be enabled in .initialise() to have spacing work properly)</summary>
 	
 | TAG | TYPE |
@@ -350,6 +370,35 @@
 |-|-|
 | part_id | REAL |
 
+</details>
+
+<details>
+<summary>PARTICLES - NUMBER (Amount of particles to create)</summary>
+  
+| TAG | TYPE |
+|-|-|
+| part_number | REAL |
+
+</details>
+
+<details>
+<summary>PART - OFFSET X</summary>
+	
+| TAG | TYPE |
+|-|-|
+| part_offset_x | REAL |
+| part_offset_x_return_speed | REAL |
+	
+</details>
+
+<details>
+<summary>PART - OFFSET Y</summary>
+	
+| TAG | TYPE |
+|-|-|
+| part_offset_y | REAL |
+| part_offset_y_return_speed | REAL |
+	
 </details>
 
 <details>
