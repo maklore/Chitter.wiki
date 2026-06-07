@@ -53,9 +53,11 @@ Here is a new line with a [colour : #00ff00]green[] colour.");
 >
 > Please use multi-line string literals or `\n` if you want line breaks.
 
-> Modifiers must at minimum have one character between starting and closing.
+> Modifiers must at minimum have one character space between 
 >
-> Like this `"[wait_seconds : 2] []"` otherwise they will be ignored.
+> starting and closing tags. `"[wait_seconds : 2] []"`.
+>
+> Will be ignored otherwise.
 
 ## .queue_empty(_id)
 
