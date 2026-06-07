@@ -22,7 +22,7 @@
 </details>
 
 <details>
-<summary>FONT (_fontDrawEach must be enabled in .initialise() to have spacing work properly)</summary>
+<summary>FONT (_fontDrawEach must be set true in .initialise() to have spacing work properly)</summary>
 	
 | TAG | TYPE |
 |-|-|
