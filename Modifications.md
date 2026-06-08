@@ -443,19 +443,19 @@
 | part_size_min    | REAL |
 | part_size_max    | REAL |
 | part_size_incr   | REAL |
-| part_size_wiggle | BOOL |
+| part_size_wiggle | REAL |
 | |
 | part_size_x        | BOOL |
 | part_size_x_min    | REAL |
 | part_size_x_max    | REAL |
 | part_size_x_incr   | REAL |
-| part_size_x_wiggle | BOOL |
+| part_size_x_wiggle | REAL |
 | |
 | part_size_y        | BOOL |
 | part_size_y_min    | REAL |
 | part_size_y_max    | REAL |
 | part_size_y_incr   | REAL |
-| part_size_y_wiggle | BOOL |
+| part_size_y_wiggle | REAL |
 
 </details>
 
@@ -479,7 +479,7 @@
 | part_speed_min    | REAL |
 | part_speed_max    | REAL |
 | part_speed_incr   | REAL |
-| part_speed_wiggle | BOOL |
+| part_speed_wiggle | REAL |
 
 </details>
 
@@ -491,8 +491,8 @@
 | part_direction | BOOL |
 | part_direction_min    | REAL |
 | part_direction_max    | REAL |
-| part_direction_increase   | REAL |
-| part_direction_wiggle | BOOL |
+| part_direction_increase | REAL |
+| part_direction_wiggle | REAL |
 
 </details>
 
@@ -516,7 +516,7 @@
 | part_orientation_min      | REAL |
 | part_orientation_max      | REAL |
 | part_orientation_incr     | REAL |
-| part_orientation_wiggle   | BOOL |
+| part_orientation_wiggle   | REAL |
 | part_orientation_relative | BOOL |
 
 </details>
