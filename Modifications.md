@@ -518,6 +518,12 @@
 | part_orientation_incr     | REAL |
 | part_orientation_wiggle   | REAL |
 | part_orientation_relative | BOOL |
+|||
+| part_orientation_oscillate | BOOL |
+| part_orientation_oscillate_angle | REAL |
+| part_orientation_oscillate_frq | REAL |
+| part_orientation_oscillate_amp | REAL |
+| part_orientation_oscillate_sep | REAL |
 
 </details>
 
