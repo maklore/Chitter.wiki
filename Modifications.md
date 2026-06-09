@@ -196,7 +196,7 @@
   
 | TAG | TYPE | DESC |
 |-|-|-|
-| write_speed | REAL | FRAMES PER GAME SPEED |
+| write_speed | REAL | Characters per second |
 
 </details>
 
