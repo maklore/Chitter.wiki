@@ -1,5 +1,4 @@
-
-# Welcome to Chitter v0.1!
+# Welcome to Chitter v0.x!
 
 This is a text altering system that adds modified strings to a queue system with and ID.
 
