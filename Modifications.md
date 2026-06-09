@@ -22,6 +22,17 @@
 </details>
 
 <details>
+<summary>HARD STOP</summary>
+	
+| TAG | TYPE |
+|-|-|
+| hard_stop_frames | REAL |
+| hard_stop_seconds | REAL |
+	
+</details>
+
+
+<details>
 <summary>FONT (_fontDrawEach must be set true in .initialise() to have spacing work properly)</summary>
 	
 | TAG | TYPE |
