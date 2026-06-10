@@ -9,19 +9,19 @@
 Particles example: 
 
 ```gml
-Chitter().add("0_0", "Maklore", "Hello [particles : true, part_id : 0, part_colour1 : #ff0000]world![]");
+Chitter().add("0_0", "Maklore", "Hello [part, part_id : 0, part_colour1 : #ff0000]world![]");
 ```
 
 For each ***unique*** particle group effects you must increase the part_id ***index*** in an ***ascending*** order.
 
 ```gml
-Chitter().add("0_0", "Maklore", "[particles : true, part_id : 0, part_colour1 : #ff0000]Hello[] [particles : true, part_id : 1, part_colour1 : #00ff00]world![]");
+Chitter().add("0_0", "Maklore", "[part, part_id : 0, part_colour1 : #ff0000]Hello[] [part, part_id : 1, part_colour1 : #00ff00]world![]");
 ```
 
 SDF Font effects example:
 
 ```gml
-Chitter().add("0_0", "Maklore", "[colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff]Hello World![]");
+Chitter().add("0_0", "Maklore", "[colour : #ffffff, sdf, sdf_core_colour : #5555ff, sdf_outline, sdf_outline_distance : 3, sdf_outline_colour : #ffffff]Hello World![]");
 ```
 
 > If you want to change the colour of effects outside the core body when using SDF
@@ -46,7 +46,7 @@ seen in `Example 2`.
 
 > Example 1:
 ```gml
-SDF_white_outline = "colour : #ffffff, sdf : true, sdf_core_colour : #5555ff, sdf_outline : true, sdf_outline_distance : 3, sdf_outline_colour : #ffffff"
+SDF_white_outline = "colour : #ffffff, sdf, sdf_core_colour : #5555ff, sdf_outline, sdf_outline_distance : 3, sdf_outline_colour : #ffffff"
 ```
 > Example 2:
 ```gml
