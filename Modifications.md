@@ -246,10 +246,12 @@
 <details>
 <summary>SDF (SDF must be enabled in font asset, recommend max spread for best effect)</summary>
   
-| TAG | TYPE | RANGE |
-|-|-|-|
+| TAG | TYPE |
+|-|-|
 | sdf | BOOL |
 | sdf_thickness | REAL |
+
+> `sdf` must be added to use other SDF tags.
 
 </details>
 <details>
@@ -371,7 +373,7 @@
 | TAG | TYPE |
 |-|-|
 | part | BOOL |
-
+> `part` must be added to use other `part_` tags.
 </details>
 
 <details>
