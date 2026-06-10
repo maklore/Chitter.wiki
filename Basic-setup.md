@@ -1,3 +1,4 @@
+(WORK IN PROGRESS)
 ## Installation 
 
 * Go to [latest release](https://github.com/maklore/Chitter/releases/latest)* and download the `Chitter_v*.yymps`.
