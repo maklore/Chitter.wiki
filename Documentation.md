@@ -13,7 +13,7 @@ Initialises Chitter.
 | `_fontASSET` | Asset.GMFont | Base font |
 | `_fontColour` | Constant.colour or Real | Base font colour |
 | `[_soundASSET]` | Asset.GMSound | Base sound |
-| `[_fontDrawEach]` | Bool | Set true if using a non monospace font and/or using font swap tags |
+| `[_fontDrawEach]` | Bool | Set true if using a non monospace font and/or using font_swap tag |
 
 > Using a non monospace font draws each letter 
 >
