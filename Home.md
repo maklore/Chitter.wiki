@@ -1,4 +1,4 @@
-_**Hi and welcome!**_
+_**Welcome!**_
 
 Chitter is a text altering dialogue system that focuses on using modification tags to alter how the text looks when drawn.
 
@@ -6,7 +6,11 @@ Even though this is a dialogue system, there are no background boxes or choice b
 
 <br></br>
 
-Once the text has been altered it will be sent to a queue system to be stored, retrieved-, drawn-, and removed later.
+When the text has been altered and added it will be sent to a queue system to be stored, retrieved-, drawn-, 
+
+and removed at a later time.
+
+<br></br>
 
 Chitter does not use the `.` accessor in the "traditional" struct way.
 
