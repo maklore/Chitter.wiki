@@ -37,5 +37,5 @@ if keyboard_check_pressed(vk_space) {
 ```
 
 Now you are ready to start using Chitter!
-> Documentation page has more information.
+> Documentation page has more in depth information.
 
