@@ -33,11 +33,11 @@
 
 
 <details>
-<summary>FONT (_fontDrawEach must be set true in .initialise() to have spacing work properly)</summary>
+<summary>FONT SWAP (_fontDrawEach must be set true in .initialise() to have spacing work properly)</summary>
 	
 | TAG | TYPE |
 |-|-|
-| font | Asset.GMFont |
+| font_swap | Asset.GMFont |
 	
 </details>
 
