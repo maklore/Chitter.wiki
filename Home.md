@@ -1,3 +1,5 @@
+_**Hi and welcome!**_
+
 Chitter is a text altering dialogue system that focuses on using [tags](https://github.com/maklore/Chitter/wiki/Modification-Tags) to alter how the text looks when drawn.
 
 Like so:
