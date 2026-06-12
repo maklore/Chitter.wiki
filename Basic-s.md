@@ -1,5 +1,6 @@
 (WORK IN PROGRESS)
-## Installation 
+
+# Installation
 
 * Go to [latest release](https://github.com/maklore/Chitter/releases/latest)* and download the `Chitter_v*.yymps`.
 > *Nothing is released yet.....
@@ -27,9 +28,10 @@ Chitter().add("ID", "Talker", "String")
 ```
 As it will add modified strings to the queue of set ID.
 > See modification page for modifier tags.
-## Fetching
 
-To fetch the queued string and send it to draw, it is recommended to use some sort of trigger.
+## Retrieve
+
+To retrieve the queued string and send it to draw, it is recommended to use some sort of trigger.
 ```gml
 if keyboard_check_pressed(vk_space) {
     Chitter().next("ID");
