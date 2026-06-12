@@ -32,7 +32,7 @@ as it will add the modified text to a queue with set ID for storing.
 Chitter().add("ID", "Talker", "String")
 ```
 
-> See modification page for modifier tags.
+> See modification [tag](https://github.com/maklore/Chitter/wiki/Modification-Tags) page for a list of tags.
 
 ## Retrieving
 
