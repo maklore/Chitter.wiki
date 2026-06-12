@@ -1,16 +1,14 @@
 _**Hi and welcome!**_
 
-Chitter is a text altering dialogue system that focuses on using [tags](https://github.com/maklore/Chitter/wiki/Modification-Tags) to alter how the text looks when drawn.
+Chitter is a text altering dialogue system that focuses on using modification tags to alter how the text looks when drawn.
 
-Like so:
-```gml
-chitter().add("0", "Maklore", "Hello [colour : #ff0000]world.[]"
-```
-This will draw the text `world.` as red.
+Even though this is a dialogue system, there are no background boxes or choice boxes implemented. <sup>_Might change at a later time._</sup>
 
-Once the text has been altered it will be sent to a queue system to be stored and retrieved later.
+<br></br>
 
-As you have maybe noticed, Chitter does not use the `.` accessor in the "traditional" struct way.
+Once the text has been altered it will be sent to a queue system to be stored, retrieved-, drawn-, and removed later.
+
+Chitter does not use the `.` accessor in the "traditional" struct way.
 
 You call `chitter()` and then use the `.` accessor.
 
