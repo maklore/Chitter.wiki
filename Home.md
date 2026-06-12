@@ -1,4 +1,4 @@
-### Hello and thank you for checking out Chitter!
+### Chitter
 
 Chitter is a text altering dialogue system.
 
