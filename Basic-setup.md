@@ -8,8 +8,8 @@
 > ADD IMAGES HERE.
 
 ## Setup
-Recommend using a persistent object for initialise and draw.
-> Replace the values with your own.
+It is recommended to use a persistent object created game initialisation for `.initialise()`.
+
 ### Create Event
 ```gml
 Chitter().initialise(fontAsset, colour);
@@ -19,17 +19,22 @@ Chitter().initialise(fontAsset, colour);
 ```gml
 Chitter().draw(x, y);
 ```
+> Replace the values with your own.
+
 > Draw should only be in one object in the room.
 ## Adding
 
-When add it's highly recommended to use the create event of an object.
+When adding it is highly recommended to use the create event of an object, 
+
+as it will add the modified text to a queue with set ID for storing.
+
 ```gml
 Chitter().add("ID", "Talker", "String")
 ```
-As it will add modified strings to the queue of set ID.
+
 > See modification page for modifier tags.
 
-## Retrieve
+## Retrieving
 
 To retrieve the queued string and send it to draw, it is recommended to use some sort of trigger.
 ```gml
