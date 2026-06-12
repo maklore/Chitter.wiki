@@ -10,7 +10,7 @@ This will draw the text `world.` as red.
 
 Once the text has been altered it will be sent to a queue system to be stored and retrieved later.
 
-As you've maybe noticed, Chitter does not use the `.` accessor in the "traditional" struct way.
+As you have maybe noticed, Chitter does not use the `.` accessor in the "traditional" struct way.
 
 You call `chitter()` and then use the `.` accessor.
 
