@@ -2,7 +2,7 @@ _**Hi and welcome!**_
 
 Chitter is a text altering dialogue system that focuses on using modification tags to alter how the text looks when drawn.
 
-Even though this is a dialogue system, there are no background boxes or choice boxes implemented. <sup>_Might change at a later time._</sup>
+Even though this is a dialogue system, there are no background boxes or choice boxes implemented. <sup>_Might change._</sup>
 
 <br></br>
 
