@@ -93,8 +93,6 @@ Chitter().next("0_0");
 
 Sends the modified string from the queue to be drawn, and removes it from the queue.
 
-Returns -2 if queue ID is invalid.
-
 Returns -1 if there are no more strings in the queue.
 
 Returns 0 if typewriter skip is triggered.
