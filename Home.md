@@ -12,8 +12,10 @@ and removed at a later time.
 
 <br></br>
 
-Chitter can use the `.` accessor in two different ways, either `chitter().` or `chitter.`.
+Chitter does not use the `.` accessor in the "traditional" way.
 
-Though by taking advantage of the autocomplete feature, you can begin typing `ch` or `chi` and then you 
+First you call `chitter()` and then add the `.` accessor.
+
+And by taking advantage of the autocomplete feature, you can begin typing `ch` or `chi` and then you 
 
 can press `enter` and then type `.` and you will get suggestions for which method you wish to access.
