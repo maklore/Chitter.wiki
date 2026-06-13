@@ -42,7 +42,7 @@
 </details>
 
 <details>
-<summary>SCRIPT</summary>
+<summary>SCRIPT (Argument free)</summary>
 	
 | TAG | TYPE |
 |-|-|
