@@ -16,6 +16,4 @@ Chitter can use the `.` accessor in two different ways, either `chitter().` or `
 
 Though by taking advantage of the autocomplete feature, you can begin typing `ch` or `chi` and then you 
 
-can press `enter` and then type `.` and you will get suggestions for which method you wish to access. 
-
-Though by hitting `enter` after typing `.` you get the `.add()` method.
+can press `enter` and then type `.` and you will get suggestions for which method you wish to access.
