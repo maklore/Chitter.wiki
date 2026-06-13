@@ -42,6 +42,16 @@
 </details>
 
 <details>
+<summary>SCRIPT</summary>
+	
+| TAG | TYPE |
+|-|-|
+| script | Function- or script name |
+| script_repeat | BOOL |
+	
+</details>
+
+<details>
 <summary>ALPHA</summary>
 
 | TAG | TYPE |
