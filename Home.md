@@ -12,11 +12,11 @@ and removed at a later time.
 
 <br></br>
 
-Chitter does not use the `.` accessor in the "traditional" struct way.
+Chitter can use the `.` accessor in two different ways.
 
-You call `chitter()` and then use the `.` accessor.
+Either like `chitter().` or `chitter.`.
 
-By taking advantage of the autocomplete feature, you can begin typing `ch` or `chi` and then you 
+But by taking advantage of the autocomplete feature, you can begin typing `ch` or `chi` and then you 
 
 can press `enter` and then type `.` and you will get suggestions for which method you wish to access. 
 
