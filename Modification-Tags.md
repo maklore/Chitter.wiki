@@ -46,7 +46,7 @@
 	
 | TAG | TYPE |
 |-|-|
-| script | Function- or script name |
+| script | FUNCTION- OR SCRIPT NAME|
 | script_repeat | BOOL |
 	
 </details>
