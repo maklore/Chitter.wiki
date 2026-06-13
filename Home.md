@@ -23,4 +23,3 @@ can press `enter` and then type `.` and you will get suggestions for which metho
 Though by hitting `enter` after typing `.` you get the `.add()` method.
 
 Which will probably be the one used the most.
-
