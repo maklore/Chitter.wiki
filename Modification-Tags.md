@@ -42,12 +42,28 @@
 </details>
 
 <details>
-<summary>SCRIPT (Without arguments)</summary>
+<summary>SCRIPT</summary>
 	
 | TAG | TYPE |
 |-|-|
-| script | FUNCTION- OR SCRIPT NAME|
+| script | FUNCTION |
+| script_arg1 | ANY |
+| script_arg2 | ANY |
+| script_arg3 | ANY |
+| script_arg4 | ANY |
+| script_arg5 | ANY |
+| script_arg6 | ANY |
+| script_arg7 | ANY |
+| script_arg8 | ANY |
+| script_arg9 | ANY |
+| script_arg10 | ANY |
+| script_arg11 | ANY |
+| script_arg12 | ANY |
+| script_arg13 | ANY |
+| script_arg14 | ANY |
+| script_arg15 | ANY |
 | script_repeat | BOOL |
+
 	
 </details>
 
