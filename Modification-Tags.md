@@ -47,21 +47,21 @@
 | TAG | TYPE |
 |-|-|
 | script | FUNCTION |
-| script_arg1 | ANY |
-| script_arg2 | ANY |
-| script_arg3 | ANY |
-| script_arg4 | ANY |
-| script_arg5 | ANY |
-| script_arg6 | ANY |
-| script_arg7 | ANY |
-| script_arg8 | ANY |
-| script_arg9 | ANY |
-| script_arg10 | ANY |
-| script_arg11 | ANY |
-| script_arg12 | ANY |
-| script_arg13 | ANY |
-| script_arg14 | ANY |
-| script_arg15 | ANY |
+| script_arg1 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg2 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg3 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg4 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg5 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg6 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg7 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg8 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg9 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg10 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg11 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg12 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg13 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg14 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
+| script_arg15 | STRING, BOOL, C_CONSTANTS, REAL, OR ASSET |
 | script_repeat | BOOL |
 
 	
@@ -102,11 +102,11 @@
 	
 | TAG | TYPE |
 |-|-|
-| colour  | HEX OR REAL - Sets for all four colours | 
-| colour1 | HEX OR REAL |
-| colour2 | HEX OR REAL |
-| colour3 | HEX OR REAL |
-| colour4 | HEX OR REAL |
+| colour  | HEX, C_CONSTANTS, OR REAL - Sets for all four colours | 
+| colour1 | HEX, C_CONSTANTS, OR REAL |
+| colour2 | HEX, C_CONSTANTS, OR REAL |
+| colour3 | HEX, C_CONSTANTS, OR REAL |
+| colour4 | HEX, C_CONSTANTS, OR REAL |
 
 </details>
 
@@ -116,8 +116,8 @@
 | TAG | TYPE | RANGE |
 |-|-|-|
 | colour_merge  | BOOL | 
-| colour_merge_1 | HEX OR REAL |
-| colour_merge_2 | HEX OR REAL |
+| colour_merge_1 | HEX, C_CONSTANTS,  OR REAL |
+| colour_merge_2 | HEX, C_CONSTANTS,  OR REAL |
 | colour_merge_amount | REAL | (0-1)|
 
 </details>
@@ -285,7 +285,7 @@
   
 | TAG | TYPE | RANGE |
 |-|-|-|
-| sdf_core_colour | HEX OR REAL |
+| sdf_core_colour | HEX, C_CONSTANTS, OR REAL |
 | sdf_core_colour_random | BOOL |
 | sdf_core_colour_random_red | REAL | (0 - 255) |
 | sdf_core_colour_random_green | REAL | (0 - 255) |
@@ -304,7 +304,7 @@
 | sdf_outline | BOOL |
 | sdf_outline_distance | REAL |
 | |
-| sdf_outline_colour | HEX OR REAL |
+| sdf_outline_colour | HEX, C_CONSTANTS, OR REAL |
 | sdf_outline_colour_random | BOOL |
 | sdf_outline_colour_random_red | REAL | (0 - 255) |
 | sdf_outline_colour_random_green | REAL | (0 - 255) |
@@ -324,7 +324,7 @@
 | sdf_glow_start | REAL |
 | sdf_glow_end | REAL |
 | |
-| sdf_glow_colour | HEX OR REAL |
+| sdf_glow_colour | HEX, C_CONSTANTS, OR REAL |
 | sdf_glow_colour_random | BOOL |
 | sdf_glow_colour_random_red | REAL | (0 - 255) |
 | sdf_glow_colour_random_green | REAL | (0 - 255) |
@@ -345,7 +345,7 @@
 | sdf_shadow_offset_x | REAL |
 | sdf_shadow_offset_y | REAL |
 | |
-| sdf_shadow_colour | HEX OR REAL |
+| sdf_shadow_colour | HEX, C_CONSTANTS, OR REAL |
 | sdf_shadow_colour_random | BOOL |
 | sdf_shadow_colour_random_red | REAL | (0 - 255) |
 | sdf_shadow_colour_random_green | REAL | (0 - 255) |
@@ -572,8 +572,8 @@
 | TAG | TYPE |
 |-|-|
 | part_colour_mix | BOOL |
-| part_colour_mix_1 | HEX OR REAL |
-| part_colour_mix_2 | HEX OR REAL |
+| part_colour_mix_1 | HEX, C_CONSTANTS, OR REAL |
+| part_colour_mix_2 | HEX, C_CONSTANTS, OR REAL |
 
 </details>
 
@@ -612,7 +612,7 @@
   
 | TAG | TYPE |
 |-|-|
-| part_colour1 | HEX OR REAL |
+| part_colour1 | HEX, C_CONSTANTS, OR REAL |
 
 </details>
 
@@ -622,8 +622,8 @@
 | TAG | TYPE |
 |-|-|
 | part_colour2 | BOOL |
-| part_colour2_1 | HEX  OR REAL |
-| part_colour2_2 | HEX OR REAL |
+| part_colour2_1 | HEX, C_CONSTANTS, OR REAL |
+| part_colour2_2 | HEX, C_CONSTANTS, OR REAL |
 
 </details>
 
@@ -633,9 +633,9 @@
 | TAG | TYPE |
 |-|-|
 | part_colour3 | BOOL |
-| part_colour3_1 | HEX OR REAL |
-| part_colour3_2 | HEX OR REAL |
-| part_colour3_3 | HEX OR REAL |
+| part_colour3_1 | HEX, C_CONSTANTS, OR REAL |
+| part_colour3_2 | HEX, C_CONSTANTS, OR REAL |
+| part_colour3_3 | HEX, C_CONSTANTS, OR REAL |
 
 </details>
 
