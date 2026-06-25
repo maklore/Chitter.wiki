@@ -2,10 +2,8 @@
 
 # Installation
 
-* Go to [latest release](https://github.com/maklore/Chitter/releases/latest)* and download the `Chitter_v*.yymps`.
-> *Nothing is released yet.....
+* Go to [latest release](https://github.com/maklore/Chitter/releases/latest) and download the `Chitter_v*.yymps`.
 * Import `Chitter_v*.yymps` as a local package.
-> ADD IMAGES HERE.
 
 ## Setup
 It is recommended to use a persistent object created game initialisation for `.initialise()`.
