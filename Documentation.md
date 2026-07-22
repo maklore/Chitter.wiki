@@ -21,16 +21,16 @@ Initialises Chitter.
 >
 > As such it uses more resources.
 
-## .add(_id, _name, _string, [_sprite])
+## .add(_id, _speaker_name, _speaker_string, [_speaker_sprite])
 
-Add name, modified string, and sprite of the talker to a queue system.
+Add name, modified string, and sprite of the speaker to a queue system.
 
 | ARGUMENT | TYPE | DESCRIPTION |
 |-|-|-|
 | `_id` | string | Queue ID|
-| `_name` | String | String name of talker |
-| `_string`| String | Modified string |
-| `[_sprite]` | Asset.GMSprite | Sprite asset of talker |
+| `_speaker_name` | String | String name of speaker |
+| `_speaker_string`| String | String or modified string of the speaker.|
+| `[_speaker_sprite]` | Asset.GMSprite | Sprite asset of speaker |
 
 
 **Examples:**
@@ -71,19 +71,19 @@ Chitter().queue_empty("0_0");
 
 Returns true if queue is empty.
 
-## .talker()
+## .get_active_speaker_name()
 
 ```gml
-Chitter().talker();
+Chitter().get_active_speaker_name();
 ```
-Returns current active talker name set in `.add()` or added through modifier tags, else returns 0.
+Returns current active speaker name set in .add() or added through modifier tags, else returns 0.
 
-## .sprite()
+## .get_active_speaker_sprite()
 
 ```gml
-Chitter().sprite();
+Chitter().get_active_speaker_sprite();
 ``` 
-Returns current active talker sprite set in `.add()` or added through modifier tags, else returns 0.
+Returns current active speaker sprite set in `.add()` or added through modifier tags, else returns 0.
 
 ## .next(_id)
 
