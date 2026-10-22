@@ -31,6 +31,15 @@
 	
 </details>
 
+<details>
+<summary>REWIND</summary>
+	
+| TAG | TYPE |
+|-|-|
+| rewind | BOOL |
+| rewind_speed | REAL |
+	
+</details>
 
 <details>
 <summary>FONT SWAP (_fontDrawEach must be set true in .initialise() to have spacing work properly)</summary>
