@@ -59,6 +59,30 @@ Here is a new line with a [colour : #00ff00]green[] colour.");
 >
 > Will be ignored otherwise.
 
+## .queue_clear(_id)
+
+```gml
+Chitter().queue_clear("0_0");
+```
+
+| ARGUMENT | TYPE | DESCRIPTION |
+|-|-|-|
+| `_id` | string | Queue ID |
+
+Removes all dialogue from the queue ID
+
+## .queue_reset(_id)
+
+```gml
+Chitter().queue_reset("0_0");
+```
+
+| ARGUMENT | TYPE | DESCRIPTION |
+|-|-|-|
+| `_id` | string | Queue ID |
+
+Ends the dialogue and resets 
+
 ## .queue_empty(_id)
 
 ```gml
