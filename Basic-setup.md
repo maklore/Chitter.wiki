@@ -1,5 +1,3 @@
-(WORK IN PROGRESS)
-
 # Installation
 
 * Go to [latest release](https://github.com/maklore/Chitter/releases/latest) and download the `Chitter_v*.yymps`.
@@ -27,7 +25,7 @@ When adding it is highly recommended to use the create event of an object,
 as it will add the modified text to a queue with set ID for storing.
 
 ```gml
-Chitter().add("ID_intro", "Innkeeper", "Welcome to the town of [wave, wave_angle : 90]Beewood[].")
+Chitter().add("ID_intro", "Innkeeper", "[wave, wave_angle : 90]Welcome[] to the town of [colour : c_orange]Beewood[].")
 ```
 
 > See modification [tag](https://github.com/maklore/Chitter/wiki/Modification-Tags) page for a list of tags.
