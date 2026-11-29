@@ -10,7 +10,7 @@ It is recommended to use a persistent object created game initialisation for `.i
 
 ### Create Event
 ```gml
-Chitter().initialise(fontAsset, colour);
+Chitter().initialise(fontAsset, c_white);
 ```
 
 ### Draw GUI Event
@@ -27,7 +27,7 @@ When adding it is highly recommended to use the create event of an object,
 as it will add the modified text to a queue with set ID for storing.
 
 ```gml
-Chitter().add("ID", "Talker", "String")
+Chitter().add("ID_intro", "Innkeeper", "Welcome to the town of [wave, wave_angle : 90]Beewood[].")
 ```
 
 > See modification [tag](https://github.com/maklore/Chitter/wiki/Modification-Tags) page for a list of tags.
@@ -37,7 +37,7 @@ Chitter().add("ID", "Talker", "String")
 To retrieve the queued string and send it to draw, it is recommended to use some sort of trigger.
 ```gml
 if keyboard_check_pressed(vk_space) {
-    Chitter().next("ID");
+    Chitter().next("ID_intro");
 }
 ```
 
