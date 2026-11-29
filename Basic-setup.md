@@ -5,7 +5,7 @@
 
 ## Setup
 It is recommended to use a persistent object created game initialisation for `.initialise()`.
-
+> Replace the argument values with your own values.
 ### Create Event
 ```gml
 Chitter().initialise(fontAsset, c_white);
@@ -15,8 +15,6 @@ Chitter().initialise(fontAsset, c_white);
 ```gml
 Chitter().draw(x, y);
 ```
-> Replace the values with your own.
-
 > Draw should only be in one object in the room.
 ## Adding
 
